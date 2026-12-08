@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "generated": "2026-11-03",
-  "digest": "fe224fdb54d0a44c5104c029a9aaee50ede162cd2ff700a93765ba3fd8b92bc8",
+  "generated": "2026-12-08",
+  "digest": "b834dd804c8a79869bbf8f72beeb9efc46d7afe2194813438f4dced69885cdfb",
   "sources": [
     {
       "id": "cloudflare-v4",
@@ -31,9 +31,9 @@
       "id": "aws",
       "name": "AWS: ip-ranges.json",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "published": "2026-11-03-09-27-05",
-      "prefixes": 17760,
-      "sha256": "09b99e7cf033a5d2081614cce4dbb81de943063acaf7386defe64f54b36861af"
+      "published": "2026-12-08-08-47-05",
+      "prefixes": 17904,
+      "sha256": "d611c2a99211fa1df18cf2b6b94904b87fd197077465bfa19704231eb868d66c"
     },
     {
       "id": "github",
@@ -55,67 +55,67 @@
       "id": "google-cloud",
       "name": "Google Cloud: cloud.json (customer ranges)",
       "url": "https://www.gstatic.com/ipranges/cloud.json",
-      "published": "2026-11-03T00:14:03.507846",
-      "prefixes": 1151,
-      "sha256": "823d2e575fc012d5e18d714dbbcb7dec0493b79a8ba7b984fa00d2811e75bd39"
+      "published": "2026-12-08T06:39:20.353171",
+      "prefixes": 1163,
+      "sha256": "7b57971cecec6a153e5c4c6efa5712c6541762ba145f3e93377f9bff35d8d50b"
     },
     {
       "id": "oracle",
       "name": "Oracle Cloud: public_ip_ranges.json",
       "url": "https://docs.oracle.com/en-us/iaas/tools/public_ip_ranges.json",
-      "published": "2026-10-28T02:47:53.012304",
-      "prefixes": 1342,
-      "sha256": "4feb783093ceb90fc2615391d3aa4dae324a22057e296067b3ca55c6e4540f98"
+      "published": "2026-11-26T11:11:43.865595",
+      "prefixes": 1345,
+      "sha256": "d866f5ab49369d14d2716c09172bd056336735824de2a2a658becca80b68adad"
     },
     {
       "id": "digitalocean",
       "name": "DigitalOcean: geo feed (RFC 8805)",
       "url": "https://www.digitalocean.com/geo/google.csv",
       "published": null,
-      "prefixes": 1236,
-      "sha256": "734ca9d73be1f12b3badcb2a3570a4ad820e6a3f4f42392d2b1ed542b2cbd33a"
+      "prefixes": 1245,
+      "sha256": "be8f3ef0245657ad192fcacd2b5bb611462ca830364845d9ebfa06c8b9693938"
     },
     {
       "id": "as13335",
       "name": "RIPEstat: prefixes announced by AS13335 (Cloudflare)",
       "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS13335",
-      "published": "2026-11-03T00:00:00",
-      "prefixes": 5653,
-      "sha256": "e37e0fa9feeb43ca159fd221861fa6b3bb39e08b658d03ad6a0bd5a819458fd6"
+      "published": "2026-12-08T08:00:00",
+      "prefixes": 5933,
+      "sha256": "28e46cd0f814e18aebc16aff4b6453cc0f5f35804798839abae691db5e1a6c32"
     },
     {
       "id": "as209242",
       "name": "RIPEstat: prefixes announced by AS209242 (Cloudflare)",
       "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS209242",
-      "published": "2026-11-03T00:00:00",
-      "prefixes": 289,
-      "sha256": "13e77c0a647c59b4b06fc466b1d507f47834392df3c389cb166594333c1a0949"
+      "published": "2026-12-08T08:00:00",
+      "prefixes": 285,
+      "sha256": "ed2eab41451b0f7aefbee9005299d76fb2b3f4c9b04903513a697a7183525372"
     }
   ],
   "files": {
     "edges.json": {
-      "bytes": 5303,
-      "sha256": "53fdc3115426fa3d9418212dc788eb2f33bc1c1acc2eedc2a919808db2353fbe"
+      "bytes": 5340,
+      "sha256": "75c731f93824bcb75795ea4f2a722fe120ed5a8cc058619ae6d78e6271d1ad56"
     },
     "networks.json": {
-      "bytes": 136385,
-      "sha256": "9df5ecbd716862ffbb4c36d449fc43769fb149416140a9180a24743c7293aa04"
+      "bytes": 138545,
+      "sha256": "cbe48e04a59086408850f80a0ff7ef087def48788bf2961f2c7ce15b937fd6d0"
     }
   },
   "counts": {
     "edges": {
       "cloudflare": 22,
-      "cloudfront": 215,
+      "cloudfront": 217,
       "fastly": 24,
       "github-pages": 10
     },
     "networks": {
-      "aws": 4109,
-      "cloudflare": 784,
-      "digitalocean": 237,
+      "aws": 4125,
+      "cloudflare": 883,
+      "digitalocean": 243,
       "google": 148,
-      "google-cloud": 495,
-      "oracle": 947
+      "google-cloud": 496,
+      "oracle": 950
     }
   }
 }
